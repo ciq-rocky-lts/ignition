@@ -22,7 +22,7 @@ Version:                2.21.0
 %global dracutlibdir %{_prefix}/lib/dracut
 
 Name:           ignition
-Release:        1.2%{?dist}
+Release:        1.3%{?dist}
 Summary:        First boot installer and configuration tool (RHEL CoreOS only)
 
 # Upstream license specification: Apache-2.0
@@ -380,6 +380,9 @@ install -p -m 0755 ./ignition %{buildroot}/%{dracutlibdir}/modules.d/30ignition
 %endif
 
 %changelog
+* Tue Dec 15 2026 Jason Rodriguez <jrodriguez@ciq.com> - 2.21.0-1.3
+- Rebuild against golang 1.27.4-1 (toolchain CVE; no source change)
+
 * Wed Nov 11 2026 Jason Rodriguez <jrodriguez@ciq.com> - 2.21.0-1.2
 - Rebuild against golang 1.26.7 (toolchain CVE; no source change)
 
